@@ -3,7 +3,8 @@
 # [Ventoy](https://www.ventoy.net/)
 
 ### Просто скопировать .iso образ pocket-handybox на флешку с Ventoy.
-Требуется версия Ventoy 1.0.80 или новее. Название .iso файла [должно оканчиваться](https://www.ventoy.net/en/doc_name_identifier.html) на `_vtgrub2.iso` регистр не важен.
+Требуется версия Ventoy 1.0.80 или новее.  
+Название .iso файла [должно оканчиваться](https://www.ventoy.net/en/doc_name_identifier.html) на `_vtgrub2.iso` регистр не важен.
 
 > Альтернатива: использовать [Ventoy Menu Extension](https://www.ventoy.net/en/plugin_grubmenu.html)  
 > Распаковать из .iso образа **pocket-handybox** папку(и) `live`, `live32` на флешку с Ventoy.  
@@ -51,7 +52,8 @@ export langm
 Ищет сначала `live/extgrub.cfg` затем, если его нет - на всех дисках `phb/extgrub.cfg`
 
 Например чтобы использовать сохранения `changes=/phb` или `changes=EXIT:/phb`  
-Скопировать [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/blob/main/extgrub.cfg.example) из корня .iso в раздел с ext4 файловой системой в папку `phb` и переименовать в `extgrub.cfg`
+Скопировать [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/blob/main/extgrub.cfg.example) из корня .iso в раздел с ext4 файловой системой в папку `phb`  
+и переименовать в `extgrub.cfg`
 
 Разумеется `extgrub.cfg` можно редактировать как угодно.
 
@@ -59,7 +61,8 @@ export langm
 _Примечание: метод тестировался на версии grub4dos 0.4.6a от [chenall](http://grub4dos.chenall.net/) (в том числе в UEFI),_  
 _работа в более старых версиях grub4dos не гарантируется._
 
-Для загрузки .iso образа **pocket-handybox** в **grub4dos** добавить в основной файл конфигурации `menu.lst` следующий код:
+Для загрузки .iso образа **pocket-handybox** в **grub4dos**  
+добавить в основной файл конфигурации `menu.lst` следующий код:
 ```
 title PocketHandyBox
 set ISO=pocket-handybox_12_25_0007_vtgrub2.iso
@@ -82,5 +85,5 @@ configfile /boot/grub/menu.lst
 
 # DD
 
-Запись .iso образа **pocket-handybox** напрямую на флешку с помощью **dd** (или аналогичным методом) поддерживается,  
-Но не рекомендуется!
+Запись .iso образа **pocket-handybox** напрямую на флешку с помощью **dd** (или аналогичным методом)  
+поддерживается, но не рекомендуется!

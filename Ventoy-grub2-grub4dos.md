@@ -58,7 +58,8 @@ Please pay attention to the `ISO=` variable.
 Please specify full path to the **pocket-handybox** .iso image file, fox example:  
 `set ISO=ISO/Linux/pocket-handybox_12_25_0007_vtgrub2.iso`
 
-> Alternative: unpack the `live` and `live32` folders from the **pocket-handybox** .iso file to a USB flash-drive with grub4dos bootloader installed.  
+> Alternative: unpack the `live` and `live32` folders from the **pocket-handybox** .iso file  
+> to a USB flash-drive with grub4dos bootloader installed.  
 > Use the `boot/grub/menu.lst` config file to boot (do not remove `#`).
 
 # DD
