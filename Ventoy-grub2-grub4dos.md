@@ -65,4 +65,4 @@ Please specify full path to the **pocket-handybox** .iso image file, fox example
 # DD
 
 Writing of the **pocket-handybox** .iso image file directly to a USB flash-drive (by **dd** or by another software) is supported,  
-but not recommend!
+but not recommend! Because in this case the file system on the USB flash drive will become read-only.
