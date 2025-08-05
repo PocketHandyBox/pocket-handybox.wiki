@@ -25,7 +25,7 @@ Contents of folder `/phb/rootcopy/` (if existed) auto copied to RAM during start
 * **changes=EXIT:`/phb`** or **changes=EXIT:`/phb/changes.dat`** - keep changes in RAM, and save it only at shutdown (or by `save2flash` script)
 * **changes-ro** - keep saved changes in a read-only state
 
-### LABEL: и UUID:
+### LABEL: and UUID:
 For cheatcodes **extramod=**, **rootcopy=**, **changes=** and **from=** can use prefixes **LABEL:** or **UUID:**  
 Can specify a LABEL or UUID of filesystem for search specified path
 
