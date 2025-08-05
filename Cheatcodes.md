@@ -19,7 +19,7 @@ Contents of folder `/phb/rootcopy/` (if existed) auto copied to RAM during start
 * **rootcopy=** - copy contents of specified folder to RAM (instead of `/phb/rootcopy/`)
 * **norootcopy** - do not copy contents of rootcopy folder during startup
 
-### changes= [extgrub.cfg.example](Ventoy-grub2-grub4dos)
+### changes= [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/wiki/Ventoy-grub2-grub4dos#custom-extgrubcfg-support)
 * **changes=`/phb`** - use folder `/phb/changes` for saving changes. Must be on Ext4 partition
 * **changes=`/phb/changes.dat`** - use `/phb/changes.dat` file for saving changes. File must be created by `makepfile` script
 * **changes=EXIT:`/phb`** or **changes=EXIT:`/phb/changes.dat`** - keep changes in RAM, and save it only at shutdown (or by `save2flash` script)

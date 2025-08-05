@@ -20,7 +20,7 @@
 * **rootcopy=** - найти и скопировать указанную папку вместо `/phb/rootcopy/`
 * **norootcopy** - не копировать rootcopy
 
-### changes= [extgrub.cfg.example](Ventoy-grub2-grub4dos-RU)
+### changes= [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/wiki/Ventoy-grub2-grub4dos-RU#поддержка-пользовательского-extgrubcfg)
 * **changes=`/phb`** - использовать папку `/phb/changes` для сохранения изменений. Файловая система должна быть Ext4
 * **changes=`/phb/changes.dat`** - использовать файл `/phb/changes.dat` для сохранения изменений. Файл должен быть предварительно создан с помощью скрипта `makepfile`
 * **changes=EXIT:`/phb`** или **changes=EXIT:`/phb/changes.dat`** - хранить изменения сделанные во время сеанса в оперативной памяти и производить запись на носитель только при выключении (либо вручную с помощью скрипта `save2flash`)
