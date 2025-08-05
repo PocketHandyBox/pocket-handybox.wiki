@@ -9,3 +9,5 @@
 [**Параметры загрузки (cheatcodes)**](Cheatcodes-RU)
 
 [**Структура каталогов в .iso и другие опции загрузки**](Folders-Cheatcodes-RU)
+
+[**Загрузка PocketHandyBox по сети через PXE**](PXE-RU)

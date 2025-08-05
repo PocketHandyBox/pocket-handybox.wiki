@@ -5,3 +5,5 @@
 [**Параметры загрузки (cheatcodes)**](Cheatcodes-RU)
 
 [**Структура каталогов в .iso и другие опции загрузки**](Folders-Cheatcodes-RU)
+
+[**PXE сетевая загрузка**](PXE-RU)
