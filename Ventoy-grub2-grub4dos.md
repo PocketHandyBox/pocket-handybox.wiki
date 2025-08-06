@@ -34,8 +34,8 @@ Please specify full path to the **pocket-handybox** .iso image file (with beginn
 When pressed - it search for `live/extgrub.cfg` and if it is not found - for `phb/extgrub.cfg`
 
 For example. To use `changes=/phb` or `changes=EXIT:/phb`  
-Copy the [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/blob/main/extgrub.cfg.example) file from root of the **pocket-handybox** .iso image file to some ext4 partition  
-to `phb` folder and remove `.example` extension.  
+Copy the [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/blob/main/extgrub.cfg.example) file from root of the **pocket-handybox** .iso image file to  
+some ext4 partition to `phb` folder and remove `.example` extension.  
 
 File `extgrub.cfg` is customizable. Edit it as needed.
 
@@ -58,11 +58,11 @@ Please pay attention to the `ISO=` variable.
 Please specify full path to the **pocket-handybox** .iso image file, fox example:  
 `set ISO=ISO/Linux/pocket-handybox_12_25_0007_vtgrub2.iso`
 
-> Alternative: unpack the `live` and `live32` folders from the **pocket-handybox** .iso file  
-> to a USB flash-drive with grub4dos bootloader installed.  
+> Alternative: unpack the `live` and `live32` folders from the **pocket-handybox** .iso  
+> file to a USB flash-drive with grub4dos bootloader installed.  
 > Use the `boot/grub/menu.lst` config file to boot (do not remove `#`).
 
 # DD
 
-Writing of the **pocket-handybox** .iso image file directly to a USB flash-drive (by **dd** or by another software) is supported,  
-but not recommend! Because in this case the file system on the USB flash drive will become read-only.
+Writing of the **pocket-handybox** .iso image file directly to a USB flash-drive (by **dd** or by another software) is supported, but not recommend!
+Because in this case the file system on the USB flash drive will become read-only.

@@ -28,9 +28,9 @@ Common modules loaded from `/live/firmware/` (and `/live/lang/` if boot with **l
 
 Additional modules auto loaded from folders `phb/modules` and `phb/modules32` (for i686 version) during startup
 
-Contents of folder `/phb/rootcopy/` (if existed) auto copied to RAM during startup. If boot from folder,  
-but not from .iso file - folder `/live/rootcopy/` or `/live32/rootcopy/` will be used,  
-but only if `/phb/rootcopy/` not found.
+Contents of folder `/phb/rootcopy/` (if existed) auto copied to RAM during startup.  
+If boot from folder, but not from .iso file - folder `/live/rootcopy/` or  
+`/live32/rootcopy/` will be used, but only if `/phb/rootcopy/` not found.
 
 ## Cheatcodes
 Boot with **nvidia=** for load modules from folder `/live/nvidia/`

@@ -52,14 +52,13 @@ export langm
 Ищет сначала `live/extgrub.cfg` затем, если его нет - на всех дисках `phb/extgrub.cfg`
 
 Например чтобы использовать сохранения `changes=/phb` или `changes=EXIT:/phb`  
-Скопировать [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/blob/main/extgrub.cfg.example) из корня .iso в раздел с ext4 файловой системой в папку `phb`  
-и переименовать в `extgrub.cfg`
+Скопировать [extgrub.cfg.example](https://github.com/PocketHandyBox/pocket-handybox/blob/main/extgrub.cfg.example) из корня .iso в раздел с ext4 файловой системой  
+в папку `phb` и переименовать в `extgrub.cfg`
 
 Разумеется `extgrub.cfg` можно редактировать как угодно.
 
 # grub4dos
-_Примечание: метод тестировался на версии grub4dos 0.4.6a от [chenall](http://grub4dos.chenall.net/) (в том числе в UEFI),_  
-_работа в более старых версиях grub4dos не гарантируется._
+_Примечание: метод тестировался на версии grub4dos 0.4.6a от [chenall](http://grub4dos.chenall.net/) (в том числе в UEFI), работа в более старых версиях grub4dos не гарантируется._
 
 Для загрузки .iso образа **pocket-handybox** в **grub4dos**  
 добавить в основной файл конфигурации `menu.lst` следующий код:
@@ -85,6 +84,5 @@ configfile /boot/grub/menu.lst
 
 # DD
 
-Запись .iso образа **pocket-handybox** напрямую на флешку с помощью **dd** (или аналогичным методом)  
-поддерживается, но не рекомендуется! Так как при таком методе записи не предусмотрено  
-возможности сохранения дополнительных модулей и файлов на флешку.
+Запись .iso образа **pocket-handybox** напрямую на флешку с помощью **dd** (или аналогичным методом) поддерживается, но не рекомендуется!
+Так как при таком методе записи не предусмотрено возможности сохранения дополнительных модулей и файлов на флешку.
