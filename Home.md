@@ -2,6 +2,10 @@
 
 **PocketHandyBox** portable Linux distribution designed for hardware testing, servicing PCs, laptops.
 
+Forum threads  
+[EN] [forum.puppylinux.com](https://forum.puppylinux.com/viewtopic.php?t=13647)  
+[RU] [forum.puppyrus.org](https://forum.puppyrus.org/index.php?topic=24381.0)
+
 ***
 
 [**Boot the .iso image from Ventoy / grub2 / grub4dos**](Ventoy-grub2-grub4dos)
