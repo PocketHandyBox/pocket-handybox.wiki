@@ -1,6 +1,6 @@
 ## Welcome to the PocketHandyBox Wiki!
 
-**PocketHandyBox** portable Linux distribution designed for hardware testing, servicing PCs, laptops.
+**PocketHandyBox** portable Linux distribution (based on Debian and Devuan) with NVIDIA drivers OOTB. Designed for hardware testing, servicing PCs and laptops.
 
 Forum threads  
 [EN] [forum.puppylinux.com](https://forum.puppylinux.com/viewtopic.php?t=13647)  

@@ -1,6 +1,6 @@
 ## Добро пожаловать в PocketHandyBox Wiki!
 
-**PocketHandyBox** портативный Linux дистрибутив предназначенный для тестирования, обслуживания ПК, ноутбуков.
+**PocketHandyBox** компактный портативный Linux дистрибутив на базе Debian (и Devuan) с поддержкой NVIDIA "из коробки", предназначенный для тестирования, обслуживания ПК, ноутбуков.
 
 Обсуждение на форуме  
 [EN] [forum.puppylinux.com](https://forum.puppylinux.com/viewtopic.php?t=13647)  
