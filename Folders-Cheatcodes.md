@@ -1,5 +1,5 @@
 ## Folder structure
-Folders `live` и `live32` can be unpacked from .iso to any supported filesystem  
+Folders `live` and `live32` can be unpacked from .iso to any supported filesystem  
 for [boot directly](Ventoy-grub2-grub4dos) (from folder, but not from .iso file).
 
 | Folder `live`                            | Description                                   |

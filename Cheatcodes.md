@@ -10,11 +10,11 @@
 * **nohd** - search for modules only on CD/DVD (`/dev/sr*`) during startup
 * **ramsize=** - set amount of RAM available for `/memory/changes` (default value is 60%)
 
-### `/phb/modules/` и extramod=
+### `/phb/modules/` and extramod=
 Additional modules auto loaded from folders `phb/modules` and `phb/modules32` (for i686 version) during startup  
 * **extramod=** - search for one or more external folders, and load modules from. Multiple folders (with full paths) must be separated by comma or semicolon
 
-### `/phb/rootcopy/` и rootcopy=
+### `/phb/rootcopy/` and rootcopy=
 Contents of folder `/phb/rootcopy/` (if existed) auto copied to RAM during startup  
 * **rootcopy=** - copy contents of specified folder to RAM (instead of `/phb/rootcopy/`)
 * **norootcopy** - do not copy contents of rootcopy folder during startup
